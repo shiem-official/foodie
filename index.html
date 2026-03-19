@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - ইকমার্স হেডার</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+</head>
+
+<body>
+
+    <!-- Custom Loader HTML -->
+<div class="foodie-loader" id="foodieLoader">
+    <div class="loader-content">
+        <div class="loader-logo">
+            <i class="fas fa-utensils"></i>
+            <span>Foodie</span>
+        </div>
+        <div class="loader-progress">
+            <div class="progress-bar"></div>
+        </div>
+        <div class="loader-text">লোড হচ্ছে...</div>
+    </div>
+</div>
+
+
+    <!-- স্ক্রোল ইন্ডিকেটর -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+    <!-- হেডার সেকশন start -->
+    <header class="fixed-header" id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <!-- ব্র্যান্ড/লোগো -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-utensils"></i> Foodie
+                </a>
+
+                <!-- মোবাইল টগল বাটন -->
+                <button class="navbar-toggler mobile-toggle" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent" id="navbarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- নেভিগেশন মেনু -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> হোম
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">
+                                <i class="fa-solid fa-shop"></i> দোকান
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#offer-section">
+                                <i class="fas fa-fire"></i> অফার
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">
+                                <i class="fas fa-phone"></i> যোগাযোগ
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#blogs">
+                                <i class="fas fa-blog"></i> ব্লগ
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- ডান পাশের আইকন -->
+                    <div class="right-icons">
+                        <a href="profile.html" class="icon-link">
+                            <i class="fa-solid fa-circle-user"></i>
+                        </a>
+                        <a href="#" class="icon-link">
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                        <a href="#" class="icon-link">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="cart-badge">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- হেডার সেকশন শেষ -->
+
+    <!-- Hero Carousel Section -->
+    <section class="hero-carousel">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- Carousel Inner -->
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="images/c1.jpg" class="d-block w-100" alt="Delicious Food"
+                        style="height: 600px; object-fit: cover;">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h1 class="display-3 fw-bold mb-4">স্বাগতম Foodie পরিবারে</h1>
+                        <p class="lead fs-3 mb-4">সুস্বাদু খাবারের অসাধারণ সংগ্রহ</p>
+                        <a href="#" class="btn btn-primary btn-lg px-5 py-3">এখনই অর্ডার করুন</a>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="images/c2.jpg" class="d-block w-100" alt="Pizza"
+                        style="height: 600px; object-fit: cover;">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h1 class="display-3 fw-bold mb-4">বিশেষ অফার চলছে</h1>
+                        <p class="lead fs-3 mb-4">সকল পিজ্জাতে ২০% ছাড়</p>
+                        <a href="#" class="btn btn-danger btn-lg px-5 py-3">অফার দেখুন</a>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <img src="images/c3.jpg" class="d-block w-100" alt="Dessert"
+                        style="height: 600px; object-fit: cover;">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h1 class="display-3 fw-bold mb-4">মিষ্টি মুহূর্তের জন্য</h1>
+                        <p class="lead fs-3 mb-4">ডেজার্ট অর্ডার করলে ফ্রি ড্রিংকস</p>
+                        <a href="#" class="btn btn-warning btn-lg px-5 py-3">অর্ডার করুন</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section py-5" id="products">
+        <div class="container">
+            <!-- Section Title -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-5 fw-bold mb-3">আমাদের জনপ্রিয় খাবার</h2>
+                    <p class="lead text-muted">বেছে নিন আপনার পছন্দের খাবার</p>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="row g-4">
+                <!-- Product Card 1 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger"
+                                class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                            <span class="product-badge">-20%</span>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">চিজি বিফ বার্গার</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="rating-count">(৪.৫/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ৩২০</span>
+                                <span class="old-price">৳ ৪০০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Pizza"
+                                class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                            <span class="product-badge">নতুন</span>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">পেপারনি পিৎজা</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="rating-count">(৫/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ৫৫০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400" alt="Pasta"
+                                class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">ইটালিয়ান পাস্তা</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="rating-count">(৪/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ২৮০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400"
+                                alt="Fried Chicken" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                            <span class="product-badge">বেস্টসেলার</span>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">ক্রিস্পি ফ্রাইড চিকেন</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="rating-count">(৪.৮/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ৩৯০</span>
+                                <span class="old-price">৳ ৪৫০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400"
+                                alt="Chocolate Cake" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                            <span class="product-badge">-১৫%</span>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">চকলেট কেক</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <span class="rating-count">(৫/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ৪৫০</span>
+                                <span class="old-price">৳ ৫৩০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400" alt="Sandwich"
+                                class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">ক্লাব স্যান্ডউইচ</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="rating-count">(৪/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ২২০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=400"
+                                alt="French Fries" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                            <span class="product-badge">অফার</span>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">ফ্রেঞ্চ ফ্রাই</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half-alt text-warning"></i>
+                                <span class="rating-count">(৪.৩/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ১৫০</span>
+                                <span class="old-price">৳ ১৮০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 -->
+                <div class="col-lg-3 col-md-6 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400" alt="Salad"
+                                class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-add-to-cart">
+                                    <i class="fas fa-shopping-cart me-2"></i>কার্টে যোগ করুন
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">গ্রীক সালাদ</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="far fa-star text-warning"></i>
+                                <span class="rating-count">(৪/৫)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">৳ ১৮০</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View More Button -->
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="#" class="btn btn-view-more">
+                        আরও প্রোডাক্ট দেখুন <i class="fas fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section class="offer-section py-5" id="offer-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <!-- Left Side - Product Image -->
+                <div class="col-lg-6">
+                    <div class="offer-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+                            alt="Special Offer Pizza" class="img-fluid offer-image">
+                        <div class="offer-badge">
+                            <span>সীমিত সময়ের অফার</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Product Details -->
+                <div class="col-lg-6">
+                    <div class="offer-content">
+                        <!-- Product Name -->
+                        <h2 class="offer-title">স্পেশাল চিজি মিট পিজ্জা</h2>
+
+                        <!-- Short Description -->
+                        <p class="offer-description">
+                            ডাবল চিজ, বিফ পেপারনি, মাশরুম, অলিভ, বেল পেপার এবং স্পেশাল সস দিয়ে তৈরি আমাদের সিগনেচার
+                            পিজ্জা। প্রতিটি কামড়ে স্বাদের যেন বন্যা!
+                        </p>
+
+                        <!-- Features -->
+                        <div class="offer-features">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>১০০% খাঁটি ইটালিয়ান রেসিপি</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>ফ্রেশ হাতে বানানো ময়দা</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>ফ্রি ডেলিভারি</span>
+                            </div>
+                        </div>
+
+                        <!-- Price Comparison -->
+                        <div class="price-section">
+                            <div class="old-price">
+                                <span class="label">পুরনো দাম:</span>
+                                <span class="amount">৳ ১,২০০</span>
+                            </div>
+                            <div class="new-price">
+                                <span class="label">অফার মূল্য:</span>
+                                <span class="amount">৳ ৮৯৯</span>
+                                <span class="discount-badge">২৫% ছাড়</span>
+                            </div>
+                        </div>
+
+                        <!-- Countdown Timer -->
+                        <div class="countdown-section">
+                            <h4 class="countdown-title">
+                                <i class="fas fa-clock"></i>
+                                অফার শেষ হতে বাকি
+                            </h4>
+                            <div class="countdown-timer" id="countdown">
+                                <div class="timer-box">
+                                    <span class="hours" id="hours">48</span>
+                                    <span class="label">ঘন্টা</span>
+                                </div>
+                                <div class="timer-box">
+                                    <span class="minutes" id="minutes">00</span>
+                                    <span class="label">মিনিট</span>
+                                </div>
+                                <div class="timer-box">
+                                    <span class="seconds" id="seconds">00</span>
+                                    <span class="label">সেকেন্ড</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Order Now Button -->
+                        <div class="offer-actions">
+                            <a href="#" class="btn btn-order-now">
+                                <i class="fas fa-shopping-cart me-2"></i>
+                                এখনই অর্ডার করুন
+                            </a>
+                            <a href="#" class="btn btn-wishlist">
+                                <i class="far fa-heart"></i>
+                            </a>
+                        </div>
+
+                        <!-- Limited Stock -->
+                        <div class="stock-warning">
+                            <i class="fas fa-exclamation-circle"></i>
+                            মাত্র ১০টি পিজ্জা বাকি আছে!
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5" id="contact">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Left Side - Company Info -->
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <!-- Company Name -->
+                        <h2 class="company-name">
+                            <i class="fas fa-utensils me-2"></i>
+                            Foodie
+                        </h2>
+
+                        <!-- Tagline -->
+                        <h3 class="tagline">আমাদের সাথে যোগাযোগ করুন</h3>
+
+                        <!-- Description -->
+                        <p class="description">
+                            আমরা সবসময় আপনার পাশে আছি। খাবার নিয়ে কোনো প্রশ্ন বা পরামর্শ থাকলে নির্দ্বিধায় জানান।
+                            আমাদের টিম ২৪/৭ আপনার সেবায় নিয়োজিত।
+                        </p>
+
+                        <!-- Services Section -->
+                        <div class="services-section">
+                            <h4 class="services-title">
+                                <i class="fas fa-star me-2"></i>
+                                আমাদের কিছু সেবা
+                            </h4>
+
+                            <div class="services-grid">
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-truck"></i>
+                                    </div>
+                                    <div class="service-text">
+                                        <h5>হোম ডেলিভারি</h5>
+                                        <p>৩০ মিনিটের মধ্যে ডেলিভারি</p>
+                                    </div>
+                                </div>
+
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-utensils"></i>
+                                    </div>
+                                    <div class="service-text">
+                                        <h5>ক্যাটারিং সেবা</h5>
+                                        <p>বিবাহ ও পার্টির জন্য বিশেষ ব্যবস্থা</p>
+                                    </div>
+                                </div>
+
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-birthday-cake"></i>
+                                    </div>
+                                    <div class="service-text">
+                                        <h5>বিশেষ অর্ডার</h5>
+                                        <p>কেক ও বিশেষ খাবারের অর্ডার</p>
+                                    </div>
+                                </div>
+
+                                <div class="service-item">
+                                    <div class="service-icon">
+                                        <i class="fas fa-gift"></i>
+                                    </div>
+                                    <div class="service-text">
+                                        <h5>গিফট ভাউচার</h5>
+                                        <p>উপহার কার্ড ও বিশেষ অফার</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Additional Contact Info -->
+                        <div class="additional-contact">
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+৮৮ ০১৭১২-৩৪৫৬৭৮</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@foodie.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>গুলশান ২, ঢাকা, বাংলাদেশ</span>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Contact Form -->
+                <div class="col-lg-6">
+                    <div class="contact-form-wrapper">
+                        <h3 class="form-title">আপনার পরিচয় দিন</h3>
+
+                        <form class="contact-form">
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i>
+                                    আপনার নাম
+                                </label>
+                                <input type="text" class="form-control" id="name" placeholder="আপনার পুরো নাম লিখুন">
+                            </div>
+
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i>
+                                    ইমেইল ঠিকানা
+                                </label>
+                                <input type="email" class="form-control" id="email" placeholder="আপনার ইমেইল লিখুন">
+                            </div>
+
+                            <!-- Message Box -->
+                            <div class="form-group">
+                                <label for="message">
+                                    <i class="fas fa-comment"></i>
+                                    আপনার বার্তা
+                                </label>
+                                <textarea class="form-control" id="message" rows="5"
+                                    placeholder="আমাদের কী জানাতে চান?"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn btn-submit">
+                                <i class="fas fa-paper-plane me-2"></i>
+                                এখনই পাঠান
+                            </button>
+                        </form>
+
+                        <!-- Privacy Note -->
+                        <p class="privacy-note">
+                            <i class="fas fa-lock"></i>
+                            আপনার তথ্য সম্পূর্ণ সুরক্ষিত থাকবে
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section py-5" id="blogs">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">আমাদের ব্লগ</h2>
+                    <p class="section-subtitle">খাবার নিয়ে তথ্য ও টিপস</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Left Side - Main Blog (8 columns) -->
+                <div class="col-lg-8">
+                    <div class="main-blog-card">
+                        <div class="main-blog-image">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+                                alt="Main Blog" class="img-fluid">
+                            <div class="blog-category">ফিচার স্টোরি</div>
+                        </div>
+                        <div class="main-blog-content">
+                            <div class="blog-meta">
+                                <span class="meta-item">
+                                    <i class="far fa-calendar-alt"></i>
+                                    ১৫ মার্চ, ২০২৪
+                                </span>
+                                <span class="meta-item">
+                                    <i class="far fa-clock"></i>
+                                    ৫ মিনিট পড়তে
+                                </span>
+                                <span class="meta-item">
+                                    <i class="far fa-user"></i>
+                                    রাফিয়া রহমান
+                                </span>
+                            </div>
+
+                            <h3 class="main-blog-title">
+                                <a href="#">
+                                    রেস্তোরাঁর খাবার vs ঘরে বানানো খাবার: কোনটি স্বাস্থ্যকর?
+                                </a>
+                            </h3>
+
+                            <p class="main-blog-description">
+                                বর্তমান ব্যস্ত জীবনে আমরা অনেকেই রেস্তোরাঁর খাবারের উপর নির্ভরশীল হয়ে পড়ছি। কিন্তু ঘরে
+                                বানানো খাবারের পুষ্টিগুণ কি আমরা উপেক্ষা করছি? আজকের আর্টিকেলে আমরা রেস্তোরাঁর খাবার এবং
+                                ঘরে বানানো খাবারের মধ্যে পার্থক্য, পুষ্টিগত মান এবং স্বাস্থ্যের উপর প্রভাব নিয়ে
+                                বিস্তারিত আলোচনা করব। সেই সাথে জানব কীভাবে আমরা স্বাস্থ্যকর খাদ্যাভ্যাস গড়ে তুলতে পারি।
+                            </p>
+
+                            <div class="blog-tags">
+                                <span class="tag">#স্বাস্থ্যকরখাবার</span>
+                                <span class="tag">#রান্নারটিপস</span>
+                                <span class="tag">#লাইফস্টাইল</span>
+                            </div>
+
+                            <a href="#" class="btn-read-more">
+                                আরও পড়ুন <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side - Mini Blogs (4 columns) -->
+                <div class="col-lg-4">
+                    <div class="mini-blogs-wrapper">
+                        <h4 class="mini-blogs-title">
+                            <i class="fas fa-newspaper"></i>
+                            সাম্প্রতিক পোস্ট
+                        </h4>
+
+                        <!-- Mini Blog 1 -->
+                        <div class="mini-blog-item">
+                            <div class="mini-blog-image">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200"
+                                    alt="Healthy Salad" class="img-fluid">
+                            </div>
+                            <div class="mini-blog-content">
+                                <h5 class="mini-blog-title">
+                                    <a href="#">সহজ ও স্বাস্থ্যকর সালাদ রেসিপি</a>
+                                </h5>
+                                <p class="mini-blog-description">
+                                    মাত্র ১০ মিনিটে বানিয়ে ফেলুন টেস্টি গ্রীক সালাদ...
+                                </p>
+                                <div class="mini-blog-meta">
+                                    <i class="far fa-calendar-alt"></i> ১২ মার্চ, ২০২৪
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Blog 2 -->
+                        <div class="mini-blog-item">
+                            <div class="mini-blog-image">
+                                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200"
+                                    alt="Pizza" class="img-fluid">
+                            </div>
+                            <div class="mini-blog-content">
+                                <h5 class="mini-blog-title">
+                                    <a href="#">ঘরে বসে বানান ইটালিয়ান পিৎজা</a>
+                                </h5>
+                                <p class="mini-blog-description">
+                                    আসল ইটালিয়ান পিৎজা বানানোর সিক্রেট টিপস...
+                                </p>
+                                <div class="mini-blog-meta">
+                                    <i class="far fa-calendar-alt"></i> ১০ মার্চ, ২০২৪
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Blog 3 -->
+                        <div class="mini-blog-item">
+                            <div class="mini-blog-image">
+                                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=200" alt="Dessert"
+                                    class="img-fluid">
+                            </div>
+                            <div class="mini-blog-content">
+                                <h5 class="mini-blog-title">
+                                    <a href="#">চকলেট মুস কেক বানানোর পদ্ধতি</a>
+                                </h5>
+                                <p class="mini-blog-description">
+                                    নরম-মসৃণ চকলেট মুস কেক বানানোর সহজ রেসিপি...
+                                </p>
+                                <div class="mini-blog-meta">
+                                    <i class="far fa-calendar-alt"></i> ৮ মার্চ, ২০২৪
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Blog 4 -->
+                        <div class="mini-blog-item">
+                            <div class="mini-blog-image">
+                                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=200"
+                                    alt="Fried Chicken" class="img-fluid">
+                            </div>
+                            <div class="mini-blog-content">
+                                <h5 class="mini-blog-title">
+                                    <a href="#">ক্রিস্পি ফ্রাইড চিকেনের টিপস</a>
+                                </h5>
+                                <p class="mini-blog-description">
+                                    বাইরের মতো ক্রিস্পি চিকেন ফ্রাই করার সিক্রেট...
+                                </p>
+                                <div class="mini-blog-meta">
+                                    <i class="far fa-calendar-alt"></i> ৫ মার্চ, ২০২৪
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Mini Blog 5 -->
+                        <div class="mini-blog-item">
+                            <div class="mini-blog-image">
+                                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200"
+                                    alt="Sandwich" class="img-fluid">
+                            </div>
+                            <div class="mini-blog-content">
+                                <h5 class="mini-blog-title">
+                                    <a href="#">ক্লাব স্যান্ডউইচ রেসিপি</a>
+                                </h5>
+                                <p class="mini-blog-description">
+                                    ব্রেকফাস্টের জন্য কুইক ক্লাব স্যান্ডউইচ...
+                                </p>
+                                <div class="mini-blog-meta">
+                                    <i class="far fa-calendar-alt"></i> ৩ মার্চ, ২০২৪
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- View All Link -->
+                        <div class="view-all-blogs">
+                            <a href="#" class="btn-view-all">
+                                সব ব্লগ দেখুন <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <!-- Footer Top -->
+        <div class="footer-top py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Part 1: Logo, Address & Social Icons -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <i class="fas fa-utensils"></i>
+                                <span>Foodie</span>
+                            </div>
+
+                            <div class="footer-address">
+                                <p>
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    বাড়ি #১২৩, রোড #৪৫, গুলশান ২<br>
+                                    ঢাকা - ১২১২, বাংলাদেশ
+                                </p>
+                                <p>
+                                    <i class="fas fa-phone-alt"></i>
+                                    +৮৮ ০১৭১২-৩৪৫৬৭৮
+                                </p>
+                                <p>
+                                    <i class="fas fa-envelope"></i>
+                                    info@foodie.com
+                                </p>
+                            </div>
+
+                            <div class="footer-social">
+                                <h4 class="social-title">অনুসরণ করুন</h4>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Part 2: Quick Links (Home, Product, Blogs etc.) -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">গুরুত্বপূর্ণ লিংক</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        হোম
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        প্রোডাক্ট
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        ব্লগ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        অফার
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        আমাদের সম্পর্কে
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        ক্যারিয়ার
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Part 3: Terms, Privacy Policy, Contact Us -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">আইনগত তথ্য</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        শর্তাবলী
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        গোপনীয়তা নীতি
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        রিফান্ড পলিসি
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        শিপিং তথ্য
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        যোগাযোগ করুন
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        এফএকিউ
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <!-- Payment Methods -->
+                            <div class="payment-methods mt-4">
+                                <h4 class="payment-title">পেমেন্ট মাধ্যম</h4>
+                                <div class="payment-icons">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                    <i class="fab fa-cc-paypal"></i>
+                                    <i class="fas fa-credit-card"></i>
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Part 4: Newsletter -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">নিউজলেটার</h4>
+                            <p class="newsletter-text">
+                                সাপ্তাহিক অফার ও নতুন খাবারের আপডেট পেতে সাবস্ক্রাইব করুন
+                            </p>
+
+                            <form class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="আপনার ইমেইল">
+                                    <button class="btn-subscribe" type="submit">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <div class="app-download mt-4">
+                                <h4 class="app-title">আমাদের অ্যাপ ডাউনলোড করুন</h4>
+                                <div class="app-buttons">
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-google-play"></i>
+                                        <span>গুগল প্লে</span>
+                                    </a>
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-apple"></i>
+                                        <span>অ্যাপ স্টোর</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Trust Badge -->
+                            <div class="trust-badge mt-3">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>১০০% নিরাপদ লেনদেন</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">
+                            &copy; ২০২৪ Foodie. সর্বস্বত্ব সংরক্ষিত
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="credit text-md-end">
+                            ডিজাইন ও ডেভেলপ করেছেন
+                            <i class="fas fa-heart text-danger"></i>
+                            <a href="#" class="credit-link">ফুডি টিম</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+</button>
+    <!-- Main js -->
+    <script src="js/script.js"></script>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

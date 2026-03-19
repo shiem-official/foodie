@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - ইকমার্স হেডার</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/profile.css">
+
+
+</head>
+
+<body>
+
+    <!-- Custom Loader HTML -->
+<div class="foodie-loader" id="foodieLoader">
+    <div class="loader-content">
+        <div class="loader-logo">
+            <i class="fas fa-utensils"></i>
+            <span>Foodie</span>
+        </div>
+        <div class="loader-progress">
+            <div class="progress-bar"></div>
+        </div>
+        <div class="loader-text">লোড হচ্ছে...</div>
+    </div>
+</div>
+    <!-- স্ক্রোল ইন্ডিকেটর -->
+    <div class="scroll-indicator" id="scrollIndicator"></div>
+    <!-- হেডার সেকশন start -->
+    <header class="fixed-header" id="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <!-- ব্র্যান্ড/লোগো -->
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-utensils"></i> Foodie
+                </a>
+
+                <!-- মোবাইল টগল বাটন -->
+                <button class="navbar-toggler mobile-toggle" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarContent" id="navbarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- নেভিগেশন মেনু -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> হোম
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">
+                                <i class="fa-solid fa-shop"></i> দোকান
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#offer-section">
+                                <i class="fas fa-fire"></i> অফার
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">
+                                <i class="fas fa-phone"></i> যোগাযোগ
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#blogs">
+                                <i class="fas fa-blog"></i> ব্লগ
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- ডান পাশের আইকন -->
+                    <div class="right-icons">
+                        <a href="#" class="icon-link">
+                            <i class="fa-solid fa-circle-user"></i>
+                        </a>
+                        <a href="#" class="icon-link">
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                        <a href="#" class="icon-link">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="cart-badge">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- হেডার সেকশন শেষ -->
+
+<div class="login-container">
+    <div class="row g-0">
+        <!-- Left Side - Brand Section -->
+        <div class="col-lg-5">
+            <div class="brand-section">
+                <div class="brand-logo">
+                    <i class="fas fa-utensils"></i>
+                    Foodie
+                </div>
+                
+                <h2 class="brand-title">আপনার প্রিয় খাবারের দুনিয়া</h2>
+                
+                <p class="brand-description">
+                    Foodie তে স্বাগতম! এখানে আপনি পাবেন দেশের সেরা সব রেস্তোরাঁর খাবার। যোগ দিন আমাদের পরিবারে এবং উপভোগ করুন অসাধারণ সব অফার।
+                </p>
+                
+                <ul class="brand-features">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>৫০০+ রেস্তোরাঁ</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>৩০ মিনিটে ডেলিভারি</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>প্রথম অর্ডারে ২০% ছাড়</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <span>২৪/৭ সাপোর্ট</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Right Side - Form Section -->
+        <div class="col-lg-7">
+            <div class="form-section">
+                <!-- Tab Buttons -->
+                <div class="tab-buttons">
+                    <button class="tab-btn active" id="signinTab">সাইন ইন</button>
+                    <button class="tab-btn" id="signupTab">সাইন আপ</button>
+                </div>
+                
+                <!-- Sign In Form -->
+                <div class="form-container active" id="signinForm">
+                    <form>
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-envelope"></i>
+                                ইমেইল
+                            </label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" class="form-control" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-lock"></i>
+                                পাসওয়ার্ড
+                            </label>
+                            <div class="input-wrapper password-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" class="form-control" id="signinPassword" placeholder="******">
+                                <i class="fas fa-eye toggle-password" onclick="togglePassword('signinPassword', this)"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox"> মনে রাখুন
+                            </label>
+                            <a href="#" class="forgot-password">পাসওয়ার্ড ভুলে গেছেন?</a>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-sign-in-alt"></i>
+                            সাইন ইন করুন
+                        </button>
+                        
+                        <div class="divider">
+                            <span>অথবা</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button type="button" class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                ফেসবুক
+                            </button>
+                            <button type="button" class="social-btn google">
+                                <i class="fab fa-google"></i>
+                                গুগল
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Sign Up Form -->
+                <div class="form-container" id="signupForm">
+                    <form>
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-user"></i>
+                                নাম
+                            </label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-user"></i>
+                                <input type="text" class="form-control" placeholder="আপনার নাম">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-envelope"></i>
+                                ইমেইল
+                            </label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" class="form-control" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-phone"></i>
+                                ফোন নম্বর
+                            </label>
+                            <div class="input-wrapper">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" class="form-control" placeholder="০১৭১২-৩৪৫৬৭৮">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-lock"></i>
+                                পাসওয়ার্ড
+                            </label>
+                            <div class="input-wrapper password-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" class="form-control" id="signupPassword" placeholder="******">
+                                <i class="fas fa-eye toggle-password" onclick="togglePassword('signupPassword', this)"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>
+                                <i class="fas fa-lock"></i>
+                                পাসওয়ার্ড নিশ্চিত করুন
+                            </label>
+                            <div class="input-wrapper password-wrapper">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder="******">
+                                <i class="fas fa-eye toggle-password" onclick="togglePassword('confirmPassword', this)"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-options">
+                            <label class="remember-me">
+                                <input type="checkbox"> আমি শর্তাবলী মেনে নিচ্ছি
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-user-plus"></i>
+                            সাইন আপ করুন
+                        </button>
+                        
+                        <div class="divider">
+                            <span>অথবা</span>
+                        </div>
+                        
+                        <div class="social-login">
+                            <button type="button" class="social-btn facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                ফেসবুক
+                            </button>
+                            <button type="button" class="social-btn google">
+                                <i class="fab fa-google"></i>
+                                গুগল
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <!-- Footer Top -->
+        <div class="footer-top py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <!-- Part 1: Logo, Address & Social Icons -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <i class="fas fa-utensils"></i>
+                                <span>Foodie</span>
+                            </div>
+
+                            <div class="footer-address">
+                                <p>
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    বাড়ি #১২৩, রোড #৪৫, গুলশান ২<br>
+                                    ঢাকা - ১২১২, বাংলাদেশ
+                                </p>
+                                <p>
+                                    <i class="fas fa-phone-alt"></i>
+                                    +৮৮ ০১৭১২-৩৪৫৬৭৮
+                                </p>
+                                <p>
+                                    <i class="fas fa-envelope"></i>
+                                    info@foodie.com
+                                </p>
+                            </div>
+
+                            <div class="footer-social">
+                                <h4 class="social-title">অনুসরণ করুন</h4>
+                                <div class="social-icons">
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                    <a href="#" class="social-icon">
+                                        <i class="fab fa-linkedin-in"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Part 2: Quick Links (Home, Product, Blogs etc.) -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">গুরুত্বপূর্ণ লিংক</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        হোম
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        প্রোডাক্ট
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        ব্লগ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        অফার
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        আমাদের সম্পর্কে
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        ক্যারিয়ার
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Part 3: Terms, Privacy Policy, Contact Us -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">আইনগত তথ্য</h4>
+                            <ul class="footer-links">
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        শর্তাবলী
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        গোপনীয়তা নীতি
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        রিফান্ড পলিসি
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        শিপিং তথ্য
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        যোগাযোগ করুন
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#">
+                                        <i class="fas fa-chevron-right"></i>
+                                        এফএকিউ
+                                    </a>
+                                </li>
+                            </ul>
+
+                            <!-- Payment Methods -->
+                            <div class="payment-methods mt-4">
+                                <h4 class="payment-title">পেমেন্ট মাধ্যম</h4>
+                                <div class="payment-icons">
+                                    <i class="fab fa-cc-visa"></i>
+                                    <i class="fab fa-cc-mastercard"></i>
+                                    <i class="fab fa-cc-amex"></i>
+                                    <i class="fab fa-cc-paypal"></i>
+                                    <i class="fas fa-credit-card"></i>
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Part 4: Newsletter -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-widget">
+                            <h4 class="widget-title">নিউজলেটার</h4>
+                            <p class="newsletter-text">
+                                সাপ্তাহিক অফার ও নতুন খাবারের আপডেট পেতে সাবস্ক্রাইব করুন
+                            </p>
+
+                            <form class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="email" class="form-control" placeholder="আপনার ইমেইল">
+                                    <button class="btn-subscribe" type="submit">
+                                        <i class="fas fa-paper-plane"></i>
+                                    </button>
+                                </div>
+                            </form>
+
+                            <div class="app-download mt-4">
+                                <h4 class="app-title">আমাদের অ্যাপ ডাউনলোড করুন</h4>
+                                <div class="app-buttons">
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-google-play"></i>
+                                        <span>গুগল প্লে</span>
+                                    </a>
+                                    <a href="#" class="app-btn">
+                                        <i class="fab fa-apple"></i>
+                                        <span>অ্যাপ স্টোর</span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Trust Badge -->
+                            <div class="trust-badge mt-3">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>১০০% নিরাপদ লেনদেন</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="copyright">
+                            &copy; ২০২৪ Foodie. সর্বস্বত্ব সংরক্ষিত
+                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="credit text-md-end">
+                            ডিজাইন ও ডেভেলপ করেছেন
+                            <i class="fas fa-heart text-danger"></i>
+                            <a href="#" class="credit-link">ফুডি টিম</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+</button>
+    <!-- Main js -->
+    <script src="js/script.js"></script>
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- JavaScript -->
+<script>
+    // Tab Switching
+    const signinTab = document.getElementById('signinTab');
+    const signupTab = document.getElementById('signupTab');
+    const signinForm = document.getElementById('signinForm');
+    const signupForm = document.getElementById('signupForm');
+    
+    signinTab.addEventListener('click', () => {
+        signinTab.classList.add('active');
+        signupTab.classList.remove('active');
+        signinForm.classList.add('active');
+        signupForm.classList.remove('active');
+    });
+    
+    signupTab.addEventListener('click', () => {
+        signupTab.classList.add('active');
+        signinTab.classList.remove('active');
+        signupForm.classList.add('active');
+        signinForm.classList.remove('active');
+    });
+    
+    // Toggle Password Visibility
+    function togglePassword(inputId, icon) {
+        const input = document.getElementById(inputId);
+        if (input.type === 'password') {
+            input.type = 'text';
+            icon.classList.remove('fa-eye');
+            icon.classList.add('fa-eye-slash');
+        } else {
+            input.type = 'password';
+            icon.classList.remove('fa-eye-slash');
+            icon.classList.add('fa-eye');
+        }
+    }
+    
+    // Form Validation (optional)
+    document.querySelectorAll('form').forEach(form => {
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('ফর্ম সফলভাবে সাবমিট হয়েছে!');
+        });
+    });
+</script>
+</body>
+
+</html>
